@@ -1,0 +1,5 @@
+# never commit project data (course data-use rule)
+*.csv
+*.mp3
+*.npy
+__pycache__/

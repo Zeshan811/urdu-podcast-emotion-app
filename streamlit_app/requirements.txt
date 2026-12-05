@@ -1,0 +1,9 @@
+# CPU-only PyTorch (much smaller than the CUDA build)
+--extra-index-url https://download.pytorch.org/whl/cpu
+# exact versions the app was tested with
+torch==2.15.0
+transformers==5.26.0
+streamlit==1.68.0
+pandas==3.1.2
+numpy==2.5.5
+altair==6.3.0
