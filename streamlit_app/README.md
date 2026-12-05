@@ -15,10 +15,15 @@ If a column is missing, the app shows an error naming it. A file with `human_tra
 
 ## Output
 
-- A table with the predicted emotion, emotion group and confidence for every clip, downloadable as CSV.
-- Emotion trends: the share of each emotion (or of 4 emotion groups) in every 5-minute bin.
-- A per-clip emotion timeline.
-- The predicted genre of the episode (average of the clip-level genre probabilities), if `model/genre_mlp.pt` is present.
+The results are shown in five tabs:
+
+| Tab | What it shows |
+|---|---|
+| Overview | Number of clips, episode length, predicted genre, the share of the 4 emotion groups (neutral, positive, hostile, distress) and of all 12 emotions |
+| 5-min Trends | A 100% stacked bar for every 5-minute part of the episode (4 groups or 12 emotions), with the number of clips above each bar, plus the most emotional and the calmest part |
+| Timeline | One dot per clip: when it was said and which emotion was predicted |
+| Genre | The predicted genre by two methods (average probability and majority vote of the clips) and the scores of all 12 genres. Shown only if `model/genre_mlp.pt` is present |
+| All clips | A table of every clip with its emotion, group and confidence, a filter by emotion, and a CSV download |
 
 ## Model
 
@@ -27,7 +32,7 @@ If a column is missing, the app shows an error naming it. A file with `human_tra
 - **Genre classifier (optional):** an MLP (768 → 256 → 12 genres) on the same embeddings, trained with class-weighted cross-entropy.
 - **Prior correction (optional, on by default):** probabilities are re-weighted by the training class frequencies, so that trends are not exaggerated.
 
-Test performance of the shipped emotion model on held-out episodes (12 classes): macro-F1 0.16 and UAR 0.15 with the prior correction, macro-F1 0.15 and UAR 0.20 without it (chance UAR 0.08). The genre model gets about 71% of held-out episodes right.
+Test performance of the shipped emotion model on held-out episodes (12 classes): macro-F1 0.16 and UAR 0.15 with the prior correction, macro-F1 0.15 and UAR 0.20 without it (chance UAR 0.08). The genre model gets 41 of 59 held-out test episodes (about 70%) right.
 
 ## Files
 
