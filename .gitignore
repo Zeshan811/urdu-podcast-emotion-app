@@ -1,5 +1,5 @@
-# Only the app, the notebook code (outputs removed) and the figures go to GitHub. Project data,
-# outputs with transcripts, reports and the demo CSV stay local: course data-use rule.
+# Only the app, the final notebook (with outputs) and the figures go to GitHub.
+# Project data, reports and the demo CSV stay local.
 /*
 !/.gitignore
 !/streamlit_app/
