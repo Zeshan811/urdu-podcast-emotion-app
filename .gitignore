@@ -1,0 +1,5 @@
+# Only the Streamlit app goes to GitHub. Everything else here (project data, notebooks,
+# figures, reports, demo CSV) stays local: course data-use rule.
+/*
+!/.gitignore
+!/streamlit_app/
