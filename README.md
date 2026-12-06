@@ -1,6 +1,6 @@
 # Emotion, Genre, and Time Trends in Urdu Podcasts
 
-Deep Learning course project, Phase 2 by **Zeshan** and **Shahzain**.
+Deep Learning course project, Phase2 by **Zeshan** and **Shahzain**.
 
 We recognise 12 emotions and 12 genres from the transcripts of 48,458 clips in 297 Urdu podcast episodes, using human labels only. We also study how emotions change over an episode. A Streamlit app shows the results for any new episode.
 
